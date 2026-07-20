@@ -1,0 +1,26 @@
+[
+  {
+    "id": "admin_001",
+    "username": "admin1",
+    "displayName": "Admin One",
+    "passwordHash": "scrypt:32768:8:1$8CF18mZmSVg2Rvti$2362e31394a7877d9da36c456d700bffe29662914a2777c41ef7827299c8085dddfb683d9832a317aa632b9da7315417a704189363bd6f4a1c64dbe49504b6b0",
+    "role": "admin",
+    "active": true
+  },
+  {
+    "id": "admin_002",
+    "username": "admin2",
+    "displayName": "Admin Two",
+    "passwordHash": "scrypt:32768:8:1$8CF18mZmSVg2Rvti$2362e31394a7877d9da36c456d700bffe29662914a2777c41ef7827299c8085dddfb683d9832a317aa632b9da7315417a704189363bd6f4a1c64dbe49504b6b0",
+    "role": "admin",
+    "active": true
+  },
+  {
+    "id": "admin_mohan",
+    "username": "mohan",
+    "displayName": "Mohan Admin",
+    "passwordHash": "scrypt:32768:8:1$2m7FE1L7YeVLT2Dy$a977a1d00479596a3e5e80e47c75fbb440aae86a661f96cc1574c1d8e87555c0a684d0e71e554377c54da541ba39ad1cd05e8bfde1a9a2331ae6ea38a4945667",
+    "role": "admin",
+    "active": true
+  }
+]
